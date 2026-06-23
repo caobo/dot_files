@@ -1,10 +1,8 @@
 local M = { 'FylerOrg/fyler.nvim' }
 
-M.cmd = 'Fyler '
+M.cmd = 'Fyler'
 
-M.keys = {
-    { '-', '<cmd>Fyler kind=floating<CR>', { desc = 'Open fyler' } }
-}
+M.keys = { { '-', '<cmd>Fyler kind=floating<CR>', { desc = 'Open fyler' } } }
 
 function M.config()
     require('fyler').setup({
@@ -36,9 +34,9 @@ function M.config()
                 -- Size of buffer:
                 -- - string with '%' for relative (e.g. '70%')
                 -- - number for absolute
-                height = '80%',
+                height = '70%',
                 mappings = { n = { ['<CR>'] = { action = 'select', args = { close = true } } } },
-                width = '60%',
+                width = '50%',
                 -- Horizontal alignment: 'start' | 'center' | 'end'
                 col = 'center',
                 -- Vertical alignment: 'start' | 'center' | 'end'
@@ -87,8 +85,6 @@ function M.config()
             },
             indent_guides = false,
         },
-
-
     })
 end
 

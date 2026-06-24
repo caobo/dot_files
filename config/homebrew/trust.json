@@ -2,7 +2,7 @@
     "trustedtaps": [
         "asmvik/formulae",
         "theboredteam/boring-notch",
-        "felixkratz/formula",
+        "felixkratz/formulae",
         "mikker/tap"
     ]
 }

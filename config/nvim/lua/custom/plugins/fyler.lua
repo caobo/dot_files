@@ -6,12 +6,6 @@ M.keys = { { '-', '<cmd>Fyler kind=floating<CR>', { desc = 'Open fyler' } } }
 
 function M.config()
     require('fyler').setup({
-        -- Whether to skip confirmation for "simple" mutations.
-        -- A simple mutation has at most:
-        -- - 1 copy operation
-        -- - 1 delete operation
-        -- - 1 move operation
-        -- - 5 create operations
         auto_confirm_simple_mutation = false,
         -- Restricts cursor from moving outside editable region
         bound_cursor = true,

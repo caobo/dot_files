@@ -123,8 +123,8 @@ key = 'a'
     url = 'tuna://run/TunaCore.AllApplicationsCatalog.Ghostty/Open'
 
     [[comboMode.bindings.children]]
-    key = 'n'
-    url = 'tuna://run/path.%252FSystem%252FApplications%252FNotes.app/Open'
+    key = 'q'
+    url = 'tuna://run/url.obsidian:%252F%252Fopen%253Fvault=Notes&file=Quick_notes/Open%20URL'
 
 [hotkeys.app.activate]
 carbonKeyCode = 49
@@ -200,6 +200,7 @@ comboModeCheatsheetBehavior = 'never'
 comboModeKeyboardLayoutBehavior = 'forceUS'
 comboModeModifierTrigger = 'rightCommand'
 comboModeTriggerType = 'modifier'
+mainWindowAnimationsEnabled = false
 resultListNavigationBindings = 'macOSStandard'
 shelfAutoCloseWhenTasksComplete = true
 showResultsImmediatelyOnActivation = true
@@ -296,6 +297,12 @@ enabled = true
 name = 'mp'
 requiresInput = false
 template = 'tuna://run/path.%252FApplications%252F%25E9%25AB%2598%25E5%25BE%25B7%25E5%259C%25B0%25E5%259B%25BE.app/Open?show=false'
+
+[[smartLinks.entries]]
+enabled = true
+name = 'nn'
+requiresInput = false
+template = 'obsidian://open?vault=Notes&file=Quick_notes'
 
 [[smartLinks.entries]]
 enabled = true

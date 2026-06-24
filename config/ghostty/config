@@ -37,7 +37,7 @@ background-opacity = 1
 # window settings
 # ---------------------
 macos-titlebar-style = hidden
-window-padding-x = 8
+window-padding-x = 32
 window-padding-y = 2
 window-padding-balance = true
 macos-window-shadow = true

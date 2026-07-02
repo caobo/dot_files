@@ -73,17 +73,18 @@ selectedItemKeys = []
 
 [[catalogs.globalScopes]]
 catalogIdentifier = 'TunaPrompts.AIPromptCatalog'
-mode = 'all'
+mode = 'some'
 selectedItemKeys = [
     'AI Prompts',
     'Run Prompt',
+    'Run as Prompt',
     "Run with Input on Shelf\u2026",
     "Run with Input\u2026",
     "Send to Custom Prompt on Shelf\u2026",
     "Send to Custom Prompt\u2026",
     "Send to Prompt on Shelf\u2026",
     "Send to Prompt\u2026",
-    'Summarize'
+    'Writing improve'
 ]
 
 [[catalogs.sortOrders]]
@@ -101,6 +102,10 @@ key = 's'
     [[comboMode.bindings.children]]
     key = 'w'
     url = 'tuna://run/Tuna.CurrentSelectionCatalog.Current%20Clipboard/TunaCore.CommonActionsCatalog.Send%20to%20Script%E2%80%A6/TunaAutomation.ScriptsCatalog.Open%20links%20in%20Helium%20Work%20profile'
+
+    [[comboMode.bindings.children]]
+    key = 'a'
+    url = 'tuna://run/Tuna.CurrentSelectionCatalog.Current%20Text%20Selection/TunaPrompts.AIPromptCatalog.Send%20to%20Prompt%E2%80%A6/TunaPrompts.AIPromptCatalog.Writing%20improve'
 
 [[comboMode.bindings]]
 iconPath = 'apple.terminal'
@@ -360,6 +365,12 @@ template = 'https://www.youtube.com/results?search_query={{input}}'
 
 [[catalogSettings]]
 catalogIdentifier = 'TunaPrompts.AIPromptCatalog'
+
+    [catalogSettings.values]
+    Provider = 'apple'
+
+[[catalogSettings]]
+catalogIdentifier = 'com.brnbw.TunaPrompts'
 
     [catalogSettings.values]
     Provider = 'apple'

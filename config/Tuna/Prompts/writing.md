@@ -2,7 +2,7 @@
 title: Writing improve
 description: Better English writing.
 ---
-Improve my English writing to be professional and friendly, avoiding fancy words. Also, please check the spelling.
-Provide the improved content without leading or supplementary sentences, and without any additional words.
+Improve the English writing, make it professional and friendly without using fancy words. Also, please check the spelling.
+Please provide the improved content without leading or supplementary sentences.
 
 {{input}}

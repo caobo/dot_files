@@ -1,91 +1,121 @@
-schemaVersion = 1
-
-[actionPreferences]
-objectOverrides = []
-version = 2
-
-    [[actionPreferences.typeRankings]]
-    typeID = 'com.tuna.type.smart-folder'
-
-        [[actionPreferences.typeRankings.actions]]
-        actionKey = 'Browse'
-        catalogIdentifier = 'TunaCore.CommonActionsCatalog'
-
-        [[actionPreferences.typeRankings.actions]]
-        actionKey = "Search for \u2026"
-        catalogIdentifier = 'TunaCore.CommonActionsCatalog'
-
-    [[actionPreferences.typeRankings]]
-    typeID = 'com.tuna.type.text-snippet'
-
-        [[actionPreferences.typeRankings.actions]]
-        actionKey = 'Paste'
-        catalogIdentifier = 'TunaCore.CommonActionsCatalog'
-
-        [[actionPreferences.typeRankings.actions]]
-        actionKey = 'Paste as Plain Text'
-        catalogIdentifier = 'TunaCore.CommonActionsCatalog'
-
-        [[actionPreferences.typeRankings.actions]]
-        actionKey = 'Copy to Clipboard'
-        catalogIdentifier = 'TunaCore.CommonActionsCatalog'
-
-        [[actionPreferences.typeRankings.actions]]
-        actionKey = 'Type Text'
-        catalogIdentifier = 'TunaCore.CommonActionsCatalog'
-
-        [[actionPreferences.typeRankings.actions]]
-        actionKey = 'Define'
-        catalogIdentifier = 'TunaCore.CommonActionsCatalog'
-
-        [[actionPreferences.typeRankings.actions]]
-        actionKey = 'Speak Text (Say)'
-        catalogIdentifier = 'TunaCore.CommonActionsCatalog'
+schemaVersion = 4
 
 [catalogConfiguration]
 customFolders = []
-customItems = []
 folderDepthOverrides = []
+
+    [[catalogConfiguration.customItems]]
+    id = 'EEB9E4E3-4F48-495B-AE7E-D9F0506FBC06'
+    kind = 'path'
+    label = 'ji'
+    value = '/Users/Bo/Documents/Lab_activities/jiqt'
+
+    [[catalogConfiguration.customItems]]
+    id = 'B0ED53C4-F390-4487-9C45-374AA6B608F7'
+    kind = 'path'
+    label = 'db'
+    value = "~/Applications/\u8C46\u5305.app"
+
+    [[catalogConfiguration.customItems]]
+    id = 'EB15ECC6-A6D1-4B69-8119-ADA773E59BDF'
+    kind = 'path'
+    label = 'lab'
+    value = '/Users/Bo/Documents/Lab_activities'
+
+    [[catalogConfiguration.customItems]]
+    id = 'E48BC6F7-2825-43C3-842D-94A778742815'
+    kind = 'path'
+    label = 'pa'
+    value = '/Users/Bo/Documents/Papers'
+
+    [[catalogConfiguration.customItems]]
+    id = '132C1F67-D6D4-497D-A066-14C0AF0CC362'
+    kind = 'path'
+    label = 'ca'
+    value = '/Users/Bo/Documents/Calculation'
+
+    [[catalogConfiguration.customItems]]
+    id = '8C1657EE-02A8-478B-8959-0667E6C3972C'
+    kind = 'path'
+    label = 'con'
+    value = '/Users/Bo/Documents/Conference'
+
+    [[catalogConfiguration.customItems]]
+    id = '8D38510F-9EE2-47E9-974C-B8FF0BCBA570'
+    kind = 'path'
+    label = 'nt'
+    value = '/Users/Bo/Documents/Notes'
+
+    [[catalogConfiguration.customItems]]
+    id = '366AA1F9-BBDC-43A5-B4BD-88DE1A04242D'
+    kind = 'path'
+    label = 'pu'
+    value = '/Users/Bo/Documents/Publications'
+
+    [[catalogConfiguration.customItems]]
+    id = 'C8183FC7-5BDF-4929-9C1F-935422663071'
+    kind = 'path'
+    label = 'tmp'
+    value = '/Users/Bo/tmp'
+
+    [[catalogConfiguration.customItems]]
+    id = '4EC0EBA0-C736-4659-B82C-2E8D6823B35F'
+    kind = 'path'
+    label = 'dw'
+    value = '/Users/Bo/Downloads'
+
+    [[catalogConfiguration.customItems]]
+    id = '9849B347-B76C-4E99-B812-FC4D3DECDBD2'
+    kind = 'path'
+    label = 'yd'
+    value = "/Applications/\u7F51\u6613\u6709\u9053\u7FFB\u8BD1.app"
 
     [[catalogConfiguration.scriptsDirectories]]
     id = 'BB4DAEBE-57CA-479C-BB8B-39344A2C903C'
     path = '~/Documents/Software/dot_files/config/tuna/script'
 
 [[catalogs.globalScopes]]
-catalogIdentifier = 'Tuna.EffectsCatalog'
-mode = 'some'
-selectedItemKeys = [ 'Confetti', 'Math' ]
+catalogIdentifier = 'tuna.effects'
+
+    [catalogs.globalScopes.scope]
+    kind = 'none'
 
 [[catalogs.globalScopes]]
-catalogIdentifier = 'Tuna.ModesCatalog'
-mode = 'some'
-selectedItemKeys = [ 'Combo Mode', 'Fuzzy Mode', 'Text Mode' ]
+catalogIdentifier = 'tuna.emoji'
+
+    [catalogs.globalScopes.scope]
+    kind = 'none'
 
 [[catalogs.globalScopes]]
-catalogIdentifier = 'TunaAutomation.ShortcutsCatalog'
-mode = 'some'
-selectedItemKeys = [ 'New Shortcut', 'Quit all apps' ]
+catalogIdentifier = 'tuna.shortcuts'
 
-[[catalogs.globalScopes]]
-catalogIdentifier = 'TunaEmoji.EmojiCatalog'
-mode = 'all'
-selectedItemKeys = []
+    [catalogs.globalScopes.scope]
+    itemIDs = [
+        'Check Spelling',
+        'Connect VPN',
+        'Create Tab Group',
+        'Directions Home',
+        'Disconnect VPN',
+        'Make QR Code',
+        'New Shortcut',
+        'New Shortcut 2',
+        'Play Playlist',
+        'Play Sound',
+        'Scan QR Code',
+        'Set Audio Output',
+        'Shazam shortcut',
+        'Tea Timer',
+        'Text Last Image',
+        'Translate Selected Text',
+        'Word of the Day',
+        "\u62CD\u7167\u95EE\u8C46\u5305",
+        "\u6CE8\u6587\u72B6\u6CC1\u3092\u78BA\u8A8D\u3059\u308B\u2026"
+    ]
+    kind = 'excluding'
 
-[[catalogs.globalScopes]]
-catalogIdentifier = 'TunaPrompts.AIPromptCatalog'
-mode = 'some'
-selectedItemKeys = [
-    'AI Prompts',
-    'Run Prompt',
-    'Run as Prompt',
-    "Run with Input on Shelf\u2026",
-    "Run with Input\u2026",
-    "Send to Custom Prompt on Shelf\u2026",
-    "Send to Custom Prompt\u2026",
-    "Send to Prompt on Shelf\u2026",
-    "Send to Prompt\u2026",
-    'Writing improve'
-]
+[[catalogs.searchPriorities]]
+catalogIdentifier = 'tuna.custom-items'
+level = 2
 
 [[catalogs.sortOrders]]
 catalogIdentifier = 'Tuna.Internal.ClipboardProxyCatalog'
@@ -97,15 +127,15 @@ key = 's'
 
     [[comboMode.bindings.children]]
     key = 's'
-    url = 'tuna://run/TunaSystem.MenuItemsCatalog.Menu%20Items/Tuna.BasicActionsCatalog.Browse'
+    url = 'tuna://run?subject=tuna.menu-items/menuItems.search&action=tuna.common-actions/browse'
 
     [[comboMode.bindings.children]]
     key = 'w'
-    url = 'tuna://run/Tuna.CurrentSelectionCatalog.Current%20Clipboard/TunaCore.CommonActionsCatalog.Send%20to%20Script%E2%80%A6/TunaAutomation.ScriptsCatalog.Open%20links%20in%20Helium%20Work%20profile'
+    url = 'tuna://run?subject=Tuna.CurrentSelectionCatalog.Current%20Clipboard&action=tuna.common-actions/send-to-script&target=TunaAutomation.ScriptsCatalog.Open%20links%20in%20Helium%20Work%20profile'
 
     [[comboMode.bindings.children]]
     key = 'a'
-    url = 'tuna://run/Tuna.CurrentSelectionCatalog.Current%20Text%20Selection/TunaPrompts.AIPromptCatalog.Send%20to%20Prompt%E2%80%A6/TunaPrompts.AIPromptCatalog.Writing%20improve'
+    url = 'tuna://run?subject=Tuna.CurrentSelectionCatalog.Current%20Text%20Selection&action=TunaPrompts.AIPromptCatalog.Send%20to%20Prompt%E2%80%A6&target=tuna.prompts//Users/bo/Documents/Software/dot_files/config/tuna/Prompts/writing.md'
 
 [[comboMode.bindings]]
 iconPath = 'apple.terminal'
@@ -113,23 +143,23 @@ key = 'a'
 
     [[comboMode.bindings.children]]
     key = 'b'
-    url = 'tuna://run/TunaCore.AllApplicationsCatalog.Helium/Open'
+    url = 'tuna://run?subject=TunaCore.AllApplicationsCatalog.Helium&action=Open'
 
     [[comboMode.bindings.children]]
     key = 'm'
-    url = 'tuna://run/path.%252FSystem%252FApplications%252FMessages.app/Open'
+    url = 'tuna://run?subject=path.%252FSystem%252FApplications%252FMessages.app&action=Open'
 
     [[comboMode.bindings.children]]
     key = 'f'
-    url = 'tuna://run/path.%252FUsers%252Fbo/Open'
+    url = 'tuna://run?subject=path.%252FUsers%252Fbo&action=Open'
 
     [[comboMode.bindings.children]]
     key = 't'
-    url = 'tuna://run/TunaCore.AllApplicationsCatalog.Ghostty/Open'
+    url = 'tuna://run?subject=TunaCore.AllApplicationsCatalog.Ghostty&action=Open'
 
     [[comboMode.bindings.children]]
     key = 'q'
-    url = 'tuna://run/url.obsidian:%252F%252Fopen%253Fvault=Notes&file=Quick_notes/Open%20URL'
+    url = 'tuna://run?subject=url.obsidian:%252F%252Fopen%253Fvault%3DNotes%26file%3DQuick_notes&action=Open%20URL'
 
 [hotkeys.app.activate]
 carbonKeyCode = 49
@@ -144,7 +174,7 @@ id = '08D2022A-D0F2-4DE4-8533-A9B9F0AEA140'
 presentation = 'hidden'
 
     [hotkeys.custom.command]
-    actionIdentifier = 'Tuna.BasicActionsCatalog.Toggle Shelf'
+    actionIdentifier = 'tuna.common-actions/toggle-shelf'
     subjectIdentifier = 'Tuna.Internal.ShelfCatalog.Shelf'
 
     [hotkeys.custom.shortcut]
@@ -152,12 +182,25 @@ presentation = 'hidden'
     carbonModifiers = 4096
 
 [[hotkeys.custom]]
+id = '0EEE5075-D073-4664-A366-0027101D005A'
+presentation = 'auto'
+
+    [hotkeys.custom.command]
+    actionIdentifier = 'tuna.smart-links.actions/send-to-smart-link'
+    subjectIdentifier = 'tuna.current-selection/Current Text Selection'
+    targetIdentifier = 'tuna.smart-links/gg'
+
+    [hotkeys.custom.shortcut]
+    carbonKeyCode = 17
+    carbonModifiers = 4096
+
+[[hotkeys.custom]]
 id = '104EF273-3466-4B05-97AC-7BCB2148D40A'
 presentation = 'auto'
 
     [hotkeys.custom.command]
-    actionIdentifier = 'Tuna.BasicActionsCatalog.Browse'
-    subjectIdentifier = 'TunaSystem.MenuItemsCatalog.Menu Items'
+    actionIdentifier = 'tuna.common-actions/browse'
+    subjectIdentifier = 'tuna.menu-items/menuItems.search'
 
     [hotkeys.custom.shortcut]
     carbonKeyCode = 12
@@ -168,8 +211,8 @@ id = '5E59F765-DD55-4967-8D37-7BE6EFBDC7F3'
 presentation = 'auto'
 
     [hotkeys.custom.command]
-    actionIdentifier = 'Tuna.BasicActionsCatalog.Browse'
-    subjectIdentifier = 'Tuna.Internal.ClipboardProxyCatalog.Clipboard History'
+    actionIdentifier = 'tuna.common-actions/browse'
+    subjectIdentifier = 'tuna.clipboard/clipboard.history.root'
 
     [hotkeys.custom.shortcut]
     carbonKeyCode = 41
@@ -180,24 +223,12 @@ id = '760BB011-9707-4416-A7B0-755A591140EC'
 presentation = 'hidden'
 
     [hotkeys.custom.command]
-    actionIdentifier = 'Tuna.BasicActionsCatalog.Add to Shelf'
+    actionIdentifier = 'tuna.common-actions/add-to-shelf'
     subjectIdentifier = 'Tuna.CurrentSelectionCatalog.Current Selection'
 
     [hotkeys.custom.shortcut]
     carbonKeyCode = 8
     carbonModifiers = 768
-
-[[hotkeys.custom]]
-id = '8AC78AA4-C6B5-4D02-B59A-95FC00DE6759'
-presentation = 'auto'
-
-    [hotkeys.custom.command]
-    actionIdentifier = "TunaSmartLinks.SmartLinksActionsCatalog.Send to Smart Link\u2026"
-    subjectIdentifier = 'Tuna.CurrentSelectionCatalog.Current Text Selection'
-
-    [hotkeys.custom.shortcut]
-    carbonKeyCode = 17
-    carbonModifiers = 4096
 
 [settings]
 backspaceBehavior = 'deleteCharacters'
@@ -210,7 +241,6 @@ resultListNavigationBindings = 'macOSStandard'
 shelfAutoCloseWhenTasksComplete = true
 showResultsImmediatelyOnActivation = true
 talkModeTriggerType = 'disabled'
-themeIdentifier = 'com.brnbw.tuna.themes.default'
 typingTimeoutDuration = 2.5000000000000004
 
 [[smartLinks.entries]]
@@ -233,36 +263,6 @@ template = 'https://baike.baidu.com/item/{{input}}'
 
 [[smartLinks.entries]]
 enabled = true
-name = 'ca'
-requiresInput = false
-template = 'tuna://run/path.%252FUsers%252Fbo%252FDocuments%252FCalculation/Open?show=false'
-
-[[smartLinks.entries]]
-enabled = true
-name = 'con'
-requiresInput = false
-template = 'tuna://run/path.%252FUsers%252Fbo%252FDocuments%252FConference/Open?show=false'
-
-[[smartLinks.entries]]
-enabled = true
-name = 'db'
-requiresInput = false
-template = 'tuna://run/path.%252FUsers%252Fbo%252FApplications%252F%25E8%25B1%2586%25E5%258C%2585.app/Open?show=false'
-
-[[smartLinks.entries]]
-enabled = true
-name = 'do'
-requiresInput = false
-template = 'tuna://run/path.%252FUsers%252Fbo%252FDocuments/Open?show=false'
-
-[[smartLinks.entries]]
-enabled = true
-name = 'dw'
-requiresInput = false
-template = 'tuna://run/path.%252FUsers%252Fbo%252FDownloads/Open?show=false'
-
-[[smartLinks.entries]]
-enabled = true
 name = 'gg'
 requiresInput = true
 template = 'https://www.google.com/search?q={{input}}'
@@ -281,69 +281,9 @@ template = 'https://scholar.google.com/scholar?q={{input}}'
 
 [[smartLinks.entries]]
 enabled = true
-name = 'ji'
-requiresInput = false
-template = 'tuna://run/path.%252FUsers%252Fbo%252FDocuments%252FLab_activities%252Fjiqt/Open?show=false'
-
-[[smartLinks.entries]]
-enabled = true
-name = 'lab'
-requiresInput = false
-template = 'tuna://run/path.%252FUsers%252Fbo%252FDocuments%252FLab_activities/Open?show=false'
-
-[[smartLinks.entries]]
-enabled = true
-name = 'mn'
-requiresInput = true
-template = 'https://zh.moegirl.org.cn/index.php?search={{input}}'
-
-[[smartLinks.entries]]
-enabled = true
-name = 'mp'
-requiresInput = false
-template = 'tuna://run/path.%252FApplications%252F%25E9%25AB%2598%25E5%25BE%25B7%25E5%259C%25B0%25E5%259B%25BE.app/Open?show=false'
-
-[[smartLinks.entries]]
-enabled = true
-name = 'nn'
-requiresInput = false
-template = 'obsidian://open?vault=Notes&file=Quick_notes'
-
-[[smartLinks.entries]]
-enabled = true
-name = 'nt'
-requiresInput = false
-template = 'tuna://run/path.%252FUsers%252Fbo%252FDocuments%252FNotes/Open?show=false'
-
-[[smartLinks.entries]]
-enabled = true
-name = 'pa'
-requiresInput = false
-template = 'tuna://run/path.%252FUsers%252Fbo%252FDocuments%252FPapers/Open?show=false'
-
-[[smartLinks.entries]]
-enabled = true
-name = 'pu'
-requiresInput = false
-template = 'tuna://run/path.%252FUsers%252Fbo%252FDocuments%252FPublications/Open?show=false'
-
-[[smartLinks.entries]]
-enabled = true
-name = 'sci'
-requiresInput = true
-template = 'https://www.scienceing.com/en/result?k={{input}}&s=1&searchType=en'
-
-[[smartLinks.entries]]
-enabled = true
 name = 'st'
 requiresInput = true
 template = 'https://stackoverflow.com/search?q={{input}}'
-
-[[smartLinks.entries]]
-enabled = true
-name = 'tmp'
-requiresInput = false
-template = 'tuna://run/path.%252FUsers%252Fbo%252Ftmp/Open?show=false'
 
 [[smartLinks.entries]]
 enabled = true

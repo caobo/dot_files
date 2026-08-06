@@ -1,4 +1,9 @@
-schemaVersion = 4
+[[aliases.entries]]
+abbreviation = 'q'
+
+    [[aliases.entries.targets]]
+    catalogID = 'tuna.shortcuts'
+    id = '23B93B2E-E470-4852-A6E0-89568A6B1313'
 
 [catalogConfiguration]
 customFolders = []
@@ -74,92 +79,85 @@ folderDepthOverrides = []
     id = 'BB4DAEBE-57CA-479C-BB8B-39344A2C903C'
     path = '~/Documents/Software/dot_files/config/tuna/script'
 
-[[catalogs.globalScopes]]
-catalogIdentifier = 'tuna.effects'
+[catalogs]
+sortOrders = []
 
-    [catalogs.globalScopes.scope]
-    kind = 'none'
+    [[catalogs.globalScopes]]
+    catalogIdentifier = 'poof.snippets'
 
-[[catalogs.globalScopes]]
-catalogIdentifier = 'tuna.emoji'
+        [catalogs.globalScopes.scope]
+        kind = 'none'
 
-    [catalogs.globalScopes.scope]
-    kind = 'none'
+    [[catalogs.globalScopes]]
+    catalogIdentifier = 'tuna.effects'
 
-[[catalogs.globalScopes]]
-catalogIdentifier = 'tuna.shortcuts'
+        [catalogs.globalScopes.scope]
+        kind = 'none'
 
-    [catalogs.globalScopes.scope]
-    itemIDs = [
-        'Check Spelling',
-        'Connect VPN',
-        'Create Tab Group',
-        'Directions Home',
-        'Disconnect VPN',
-        'Make QR Code',
-        'New Shortcut',
-        'New Shortcut 2',
-        'Play Playlist',
-        'Play Sound',
-        'Scan QR Code',
-        'Set Audio Output',
-        'Shazam shortcut',
-        'Tea Timer',
-        'Text Last Image',
-        'Translate Selected Text',
-        'Word of the Day',
-        "\u62CD\u7167\u95EE\u8C46\u5305",
-        "\u6CE8\u6587\u72B6\u6CC1\u3092\u78BA\u8A8D\u3059\u308B\u2026"
-    ]
-    kind = 'excluding'
+    [[catalogs.globalScopes]]
+    catalogIdentifier = 'tuna.emoji'
 
-[[catalogs.searchPriorities]]
-catalogIdentifier = 'tuna.custom-items'
-level = 2
+        [catalogs.globalScopes.scope]
+        kind = 'none'
 
-[[catalogs.sortOrders]]
-catalogIdentifier = 'Tuna.Internal.ClipboardProxyCatalog'
-sortOrder = 'capturedAt.desc'
+    [[catalogs.globalScopes]]
+    catalogIdentifier = 'tuna.shortcuts'
+
+        [catalogs.globalScopes.scope]
+        itemIDs = [
+            'Check Spelling',
+            'Connect VPN',
+            'Create Tab Group',
+            'Directions Home',
+            'Disconnect VPN',
+            'Make QR Code',
+            'New Shortcut',
+            'New Shortcut 2',
+            'Play Playlist',
+            'Play Sound',
+            'Scan QR Code',
+            'Set Audio Output',
+            'Shazam shortcut',
+            'Tea Timer',
+            'Text Last Image',
+            'Translate Selected Text',
+            'Word of the Day',
+            "\u62CD\u7167\u95EE\u8C46\u5305",
+            "\u6CE8\u6587\u72B6\u6CC1\u3092\u78BA\u8A8D\u3059\u308B\u2026"
+        ]
+        kind = 'excluding'
+
+    [[catalogs.searchPriorities]]
+    catalogIdentifier = 'tuna.custom-items'
+    level = 2
 
 [[comboMode.bindings]]
 iconPath = 'link.badge.plus'
 key = 's'
 
-    [[comboMode.bindings.children]]
-    key = 's'
-    url = 'tuna://run?subject=tuna.menu-items/menuItems.search&action=tuna.common-actions/browse'
+    [comboMode.bindings.destination]
+    type = 'group'
 
-    [[comboMode.bindings.children]]
-    key = 'w'
-    url = 'tuna://run?subject=Tuna.CurrentSelectionCatalog.Current%20Clipboard&action=tuna.common-actions/send-to-script&target=TunaAutomation.ScriptsCatalog.Open%20links%20in%20Helium%20Work%20profile'
+        [[comboMode.bindings.destination.bindings]]
+        key = 's'
 
-    [[comboMode.bindings.children]]
-    key = 'a'
-    url = 'tuna://run?subject=Tuna.CurrentSelectionCatalog.Current%20Text%20Selection&action=TunaPrompts.AIPromptCatalog.Send%20to%20Prompt%E2%80%A6&target=tuna.prompts//Users/bo/Documents/Software/dot_files/config/tuna/Prompts/writing.md'
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'command'
+
+                [comboMode.bindings.destination.bindings.destination.command]
+                actionIdentifier = 'tuna.common-actions/browse'
+                behavior = 'run'
+                presentation = 'automatic'
+                subjectIdentifiers = [ 'tuna.menu-items/menuItems.search' ]
+                type = 'savedCommand'
 
 [[comboMode.bindings]]
 iconPath = 'apple.terminal'
 key = 'a'
 
-    [[comboMode.bindings.children]]
-    key = 'b'
-    url = 'tuna://run?subject=TunaCore.AllApplicationsCatalog.Helium&action=Open'
-
-    [[comboMode.bindings.children]]
-    key = 'm'
-    url = 'tuna://run?subject=path.%252FSystem%252FApplications%252FMessages.app&action=Open'
-
-    [[comboMode.bindings.children]]
-    key = 'f'
-    url = 'tuna://run?subject=path.%252FUsers%252Fbo&action=Open'
-
-    [[comboMode.bindings.children]]
-    key = 't'
-    url = 'tuna://run?subject=TunaCore.AllApplicationsCatalog.Ghostty&action=Open'
-
-    [[comboMode.bindings.children]]
-    key = 'q'
-    url = 'tuna://run?subject=url.obsidian:%252F%252Fopen%253Fvault%3DNotes%26file%3DQuick_notes&action=Open%20URL'
+    [comboMode.bindings.destination]
+    bindings = []
+    type = 'group'
 
 [hotkeys.app.activate]
 carbonKeyCode = 49
@@ -170,65 +168,46 @@ carbonKeyCode = 0
 carbonModifiers = 6912
 
 [[hotkeys.custom]]
-id = '08D2022A-D0F2-4DE4-8533-A9B9F0AEA140'
-presentation = 'hidden'
-
-    [hotkeys.custom.command]
-    actionIdentifier = 'tuna.common-actions/toggle-shelf'
-    subjectIdentifier = 'Tuna.Internal.ShelfCatalog.Shelf'
-
-    [hotkeys.custom.shortcut]
-    carbonKeyCode = 1
-    carbonModifiers = 4096
-
-[[hotkeys.custom]]
-id = '0EEE5075-D073-4664-A366-0027101D005A'
-presentation = 'auto'
-
-    [hotkeys.custom.command]
-    actionIdentifier = 'tuna.smart-links.actions/send-to-smart-link'
-    subjectIdentifier = 'tuna.current-selection/Current Text Selection'
-    targetIdentifier = 'tuna.smart-links/gg'
-
-    [hotkeys.custom.shortcut]
-    carbonKeyCode = 17
-    carbonModifiers = 4096
-
-[[hotkeys.custom]]
-id = '104EF273-3466-4B05-97AC-7BCB2148D40A'
-presentation = 'auto'
+id = '14E7AB87-D849-4F8C-90D4-CC75BA075B72'
 
     [hotkeys.custom.command]
     actionIdentifier = 'tuna.common-actions/browse'
-    subjectIdentifier = 'tuna.menu-items/menuItems.search'
+    behavior = 'run'
+    presentation = 'automatic'
+    subjectIdentifiers = [ 'tuna.menu-items/menuItems.search' ]
+    type = 'savedCommand'
 
     [hotkeys.custom.shortcut]
     carbonKeyCode = 12
     carbonModifiers = 4096
 
 [[hotkeys.custom]]
-id = '5E59F765-DD55-4967-8D37-7BE6EFBDC7F3'
-presentation = 'auto'
+id = '84129224-1EC8-4305-B97A-A78F612413CB'
+
+    [hotkeys.custom.command]
+    actionIdentifier = 'tuna.common-actions/toggle-shelf'
+    behavior = 'run'
+    presentation = 'automatic'
+    subjectIdentifiers = [ 'tuna.shelf/shelf.root' ]
+    type = 'savedCommand'
+
+    [hotkeys.custom.shortcut]
+    carbonKeyCode = 1
+    carbonModifiers = 4096
+
+[[hotkeys.custom]]
+id = 'AA886AE9-603A-45D1-9063-06751A9EE9E0'
 
     [hotkeys.custom.command]
     actionIdentifier = 'tuna.common-actions/browse'
-    subjectIdentifier = 'tuna.clipboard/clipboard.history.root'
+    behavior = 'run'
+    presentation = 'automatic'
+    subjectIdentifiers = [ 'tuna.clipboard/clipboard.history.root' ]
+    type = 'savedCommand'
 
     [hotkeys.custom.shortcut]
     carbonKeyCode = 41
     carbonModifiers = 4096
-
-[[hotkeys.custom]]
-id = '760BB011-9707-4416-A7B0-755A591140EC'
-presentation = 'hidden'
-
-    [hotkeys.custom.command]
-    actionIdentifier = 'tuna.common-actions/add-to-shelf'
-    subjectIdentifier = 'Tuna.CurrentSelectionCatalog.Current Selection'
-
-    [hotkeys.custom.shortcut]
-    carbonKeyCode = 8
-    carbonModifiers = 768
 
 [settings]
 backspaceBehavior = 'deleteCharacters'
@@ -236,11 +215,11 @@ comboModeCheatsheetBehavior = 'never'
 comboModeKeyboardLayoutBehavior = 'forceUS'
 comboModeModifierTrigger = 'rightCommand'
 comboModeTriggerType = 'modifier'
-mainWindowAnimationsEnabled = false
 resultListNavigationBindings = 'macOSStandard'
 shelfAutoCloseWhenTasksComplete = true
 showResultsImmediatelyOnActivation = true
 talkModeTriggerType = 'disabled'
+themeIdentifier = 'com.brnbw.tuna.themes.nuggets'
 typingTimeoutDuration = 2.5000000000000004
 
 [[smartLinks.entries]]
@@ -304,16 +283,10 @@ requiresInput = true
 template = 'https://www.youtube.com/results?search_query={{input}}'
 
 [[catalogSettings]]
-catalogIdentifier = 'TunaPrompts.AIPromptCatalog'
+catalogIdentifier = 'com.brnbw'
 
     [catalogSettings.values]
-    Provider = 'apple'
-
-[[catalogSettings]]
-catalogIdentifier = 'com.brnbw.TunaPrompts'
-
-    [catalogSettings.values]
-    Provider = 'apple'
+    'TunaPrompts.Provider' = 'apple'
 
 [[catalogSettings]]
 catalogIdentifier = 'com.brnbw.tuna.plugins.emoji'
@@ -326,3 +299,21 @@ catalogIdentifier = 'com.brnbw.tuna.themes.default'
 
     [catalogSettings.values]
     ThemeTint = 'system'
+
+[[catalogSettings]]
+catalogIdentifier = 'com.brnbw.tuna.themes.nuggets'
+
+    [catalogSettings.values]
+    ThemeTint = 'system'
+
+[[catalogSettings]]
+catalogIdentifier = 'tuna.prompts'
+
+    [catalogSettings.values]
+    Provider = 'apple'
+
+[[catalogSettings]]
+catalogIdentifier = 'tuna.smart-links'
+
+    [catalogSettings.values]
+    UseFavicone = 'true'

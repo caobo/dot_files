@@ -1,0 +1,295 @@
+[catalogConfiguration]
+customFolders = []
+folderDepthOverrides = []
+
+    [[catalogConfiguration.customItems]]
+    id = 'EEB9E4E3-4F48-495B-AE7E-D9F0506FBC06'
+    kind = 'path'
+    label = 'ji'
+    value = '/Users/Bo/Documents/Lab_activities/jiqt'
+
+    [[catalogConfiguration.customItems]]
+    id = 'B0ED53C4-F390-4487-9C45-374AA6B608F7'
+    kind = 'path'
+    label = 'db'
+    value = "~/Applications/\u8C46\u5305.app"
+
+    [[catalogConfiguration.customItems]]
+    id = 'EB15ECC6-A6D1-4B69-8119-ADA773E59BDF'
+    kind = 'path'
+    label = 'lab'
+    value = '/Users/Bo/Documents/Lab_activities'
+
+    [[catalogConfiguration.customItems]]
+    id = 'E48BC6F7-2825-43C3-842D-94A778742815'
+    kind = 'path'
+    label = 'pa'
+    value = '/Users/Bo/Documents/Papers'
+
+    [[catalogConfiguration.customItems]]
+    id = '132C1F67-D6D4-497D-A066-14C0AF0CC362'
+    kind = 'path'
+    label = 'ca'
+    value = '/Users/Bo/Documents/Calculation'
+
+    [[catalogConfiguration.customItems]]
+    id = '8C1657EE-02A8-478B-8959-0667E6C3972C'
+    kind = 'path'
+    label = 'con'
+    value = '/Users/Bo/Documents/Conference'
+
+    [[catalogConfiguration.customItems]]
+    id = '8D38510F-9EE2-47E9-974C-B8FF0BCBA570'
+    kind = 'path'
+    label = 'nt'
+    value = '/Users/Bo/Documents/Notes'
+
+    [[catalogConfiguration.customItems]]
+    id = '366AA1F9-BBDC-43A5-B4BD-88DE1A04242D'
+    kind = 'path'
+    label = 'pu'
+    value = '/Users/Bo/Documents/Publications'
+
+    [[catalogConfiguration.customItems]]
+    id = 'C8183FC7-5BDF-4929-9C1F-935422663071'
+    kind = 'path'
+    label = 'tmp'
+    value = '/Users/Bo/tmp'
+
+    [[catalogConfiguration.customItems]]
+    id = '4EC0EBA0-C736-4659-B82C-2E8D6823B35F'
+    kind = 'path'
+    label = 'dw'
+    value = '/Users/Bo/Downloads'
+
+    [[catalogConfiguration.customItems]]
+    id = '9849B347-B76C-4E99-B812-FC4D3DECDBD2'
+    kind = 'path'
+    label = 'yd'
+    value = "/Applications/\u7F51\u6613\u6709\u9053\u7FFB\u8BD1.app"
+
+    [[catalogConfiguration.scriptsDirectories]]
+    id = 'BB4DAEBE-57CA-479C-BB8B-39344A2C903C'
+    path = '~/Documents/Software/dot_files/config/tuna/script'
+
+[catalogs]
+sortOrders = []
+
+    [[catalogs.globalScopes]]
+    catalogIdentifier = 'tuna.effects'
+
+        [catalogs.globalScopes.scope]
+        kind = 'none'
+
+    [[catalogs.globalScopes]]
+    catalogIdentifier = 'tuna.emoji'
+
+        [catalogs.globalScopes.scope]
+        kind = 'none'
+
+    [[catalogs.globalScopes]]
+    catalogIdentifier = 'tuna.shortcuts'
+
+        [catalogs.globalScopes.scope]
+        itemIDs = [
+            'Check Spelling',
+            'Connect VPN',
+            'Create Tab Group',
+            'Directions Home',
+            'Disconnect VPN',
+            'Make QR Code',
+            'New Shortcut',
+            'New Shortcut 2',
+            'Play Playlist',
+            'Play Sound',
+            'Scan QR Code',
+            'Set Audio Output',
+            'Shazam shortcut',
+            'Tea Timer',
+            'Text Last Image',
+            'Translate Selected Text',
+            'Word of the Day',
+            "\u62CD\u7167\u95EE\u8C46\u5305",
+            "\u6CE8\u6587\u72B6\u6CC1\u3092\u78BA\u8A8D\u3059\u308B\u2026"
+        ]
+        kind = 'excluding'
+
+    [[catalogs.searchPriorities]]
+    catalogIdentifier = 'tuna.custom-items'
+    level = 2
+
+[[comboMode.bindings]]
+iconPath = 'link.badge.plus'
+key = 's'
+
+    [comboMode.bindings.destination]
+    type = 'group'
+
+        [[comboMode.bindings.destination.bindings]]
+        key = 's'
+
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'command'
+
+                [comboMode.bindings.destination.bindings.destination.command]
+                actionIdentifier = 'tuna.common-actions/browse'
+                behavior = 'run'
+                presentation = 'automatic'
+                subjectIdentifiers = [ 'tuna.menu-items/menuItems.search' ]
+                type = 'savedCommand'
+
+[[comboMode.bindings]]
+iconPath = 'apple.terminal'
+key = 'a'
+
+    [comboMode.bindings.destination]
+    bindings = []
+    type = 'group'
+
+[hotkeys.app.activate]
+carbonKeyCode = 49
+carbonModifiers = 256
+
+[hotkeys.app.comboMode]
+carbonKeyCode = 0
+carbonModifiers = 6912
+
+[[hotkeys.custom]]
+id = '14E7AB87-D849-4F8C-90D4-CC75BA075B72'
+
+    [hotkeys.custom.command]
+    actionIdentifier = 'tuna.common-actions/browse'
+    behavior = 'run'
+    presentation = 'automatic'
+    subjectIdentifiers = [ 'tuna.menu-items/menuItems.search' ]
+    type = 'savedCommand'
+
+    [hotkeys.custom.shortcut]
+    carbonKeyCode = 12
+    carbonModifiers = 4096
+
+[[hotkeys.custom]]
+id = '84129224-1EC8-4305-B97A-A78F612413CB'
+
+    [hotkeys.custom.command]
+    actionIdentifier = 'tuna.common-actions/toggle-shelf'
+    behavior = 'run'
+    presentation = 'automatic'
+    subjectIdentifiers = [ 'tuna.shelf/shelf.root' ]
+    type = 'savedCommand'
+
+    [hotkeys.custom.shortcut]
+    carbonKeyCode = 1
+    carbonModifiers = 4096
+
+[[hotkeys.custom]]
+id = 'AA886AE9-603A-45D1-9063-06751A9EE9E0'
+
+    [hotkeys.custom.command]
+    actionIdentifier = 'tuna.common-actions/browse'
+    behavior = 'run'
+    presentation = 'automatic'
+    subjectIdentifiers = [ 'tuna.clipboard/clipboard.history.root' ]
+    type = 'savedCommand'
+
+    [hotkeys.custom.shortcut]
+    carbonKeyCode = 41
+    carbonModifiers = 4096
+
+[settings]
+backspaceBehavior = 'deleteCharacters'
+comboModeCheatsheetBehavior = 'never'
+comboModeKeyboardLayoutBehavior = 'forceUS'
+comboModeModifierTrigger = 'rightCommand'
+comboModeTriggerType = 'modifier'
+mainWindowAnimationsEnabled = false
+resultListNavigationBindings = 'macOSStandard'
+shelfAutoCloseWhenTasksComplete = true
+showResultsImmediatelyOnActivation = true
+talkModeTriggerType = 'disabled'
+themeIdentifier = 'com.brnbw.tuna.themes.nuggets'
+typingTimeoutDuration = 2.5000000000000004
+
+[[smartLinks.entries]]
+enabled = true
+name = 'bi'
+requiresInput = true
+template = 'https://search.bilibili.com/all?keyword={{input}}'
+
+[[smartLinks.entries]]
+enabled = true
+name = 'bing'
+requiresInput = true
+template = 'https://www.bing.com/search?q={{input}}'
+
+[[smartLinks.entries]]
+enabled = true
+name = 'bk'
+requiresInput = true
+template = 'https://baike.baidu.com/item/{{input}}'
+
+[[smartLinks.entries]]
+enabled = true
+name = 'gg'
+requiresInput = true
+template = 'https://www.google.com/search?q={{input}}'
+
+[[smartLinks.entries]]
+enabled = true
+name = 'git'
+requiresInput = true
+template = 'https://github.com/search?q={{input}}'
+
+[[smartLinks.entries]]
+enabled = true
+name = 'gs'
+requiresInput = true
+template = 'https://scholar.google.com/scholar?q={{input}}'
+
+[[smartLinks.entries]]
+enabled = true
+name = 'st'
+requiresInput = true
+template = 'https://stackoverflow.com/search?q={{input}}'
+
+[[smartLinks.entries]]
+enabled = true
+name = 'wiki'
+requiresInput = true
+template = 'https://en.wikipedia.org/wiki/Special:Search?search={{input}}'
+
+[[smartLinks.entries]]
+enabled = true
+name = 'yd'
+requiresInput = false
+template = 'tuna://run/path.%252FApplications%252F%25E7%25BD%2591%25E6%2598%2593%25E6%259C%2589%25E9%2581%2593%25E7%25BF%25BB%25E8%25AF%2591.app/Open?show=false'
+
+[[smartLinks.entries]]
+enabled = true
+name = 'yt'
+requiresInput = true
+template = 'https://www.youtube.com/results?search_query={{input}}'
+
+[[catalogSettings]]
+catalogIdentifier = 'com.brnbw'
+
+    [catalogSettings.values]
+    'TunaPrompts.Provider' = 'apple'
+
+[[catalogSettings]]
+catalogIdentifier = 'com.brnbw.tuna.plugins.emoji'
+
+    [catalogSettings.values]
+    EmojiSkinTone = 'medium-light'
+
+[[catalogSettings]]
+catalogIdentifier = 'com.brnbw.tuna.themes.default'
+
+    [catalogSettings.values]
+    ThemeTint = 'system'
+
+[[catalogSettings]]
+catalogIdentifier = 'tuna.prompts'
+
+    [catalogSettings.values]
+    Provider = 'apple'

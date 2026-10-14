@@ -75,12 +75,24 @@ folderDepthOverrides = []
     label = 'yd'
     value = "/Applications/\u7F51\u6613\u6709\u9053\u7FFB\u8BD1.app"
 
+    [[catalogConfiguration.customItems]]
+    id = 'EBC0616F-960C-420E-BA2A-6334A9A001AB'
+    kind = 'path'
+    label = 'gd'
+    value = "/Applications/\u9AD8\u5FB7\u5730\u56FE.app"
+
     [[catalogConfiguration.scriptsDirectories]]
     id = 'BB4DAEBE-57CA-479C-BB8B-39344A2C903C'
     path = '~/Documents/Software/dot_files/config/tuna/script'
 
 [catalogs]
 sortOrders = []
+
+    [[catalogs.globalScopes]]
+    catalogIdentifier = 'camera-preview.commands'
+
+        [catalogs.globalScopes.scope]
+        kind = 'none'
 
     [[catalogs.globalScopes]]
     catalogIdentifier = 'poof.snippets'
@@ -92,7 +104,8 @@ sortOrders = []
     catalogIdentifier = 'tuna.effects'
 
         [catalogs.globalScopes.scope]
-        kind = 'none'
+        itemIDs = [ 'Confetti', 'effects.search' ]
+        kind = 'only'
 
     [[catalogs.globalScopes]]
     catalogIdentifier = 'tuna.emoji'
@@ -182,6 +195,20 @@ id = '14E7AB87-D849-4F8C-90D4-CC75BA075B72'
     carbonModifiers = 4096
 
 [[hotkeys.custom]]
+id = '4A4E5A34-89BD-4200-9AF7-88C65DB51EBE'
+
+    [hotkeys.custom.command]
+    actionIdentifier = 'tuna.common-actions/resolve'
+    behavior = 'run'
+    presentation = 'show'
+    subjectIdentifiers = [ 'tuna.current-selection/Current Clipboard' ]
+    type = 'savedCommand'
+
+    [hotkeys.custom.shortcut]
+    carbonKeyCode = 17
+    carbonModifiers = 4096
+
+[[hotkeys.custom]]
 id = '84129224-1EC8-4305-B97A-A78F612413CB'
 
     [hotkeys.custom.command]
@@ -212,9 +239,10 @@ id = 'AA886AE9-603A-45D1-9063-06751A9EE9E0'
 [settings]
 backspaceBehavior = 'deleteCharacters'
 comboModeCheatsheetBehavior = 'never'
+comboModeDoublePressTrigger = 'leftCommand'
 comboModeKeyboardLayoutBehavior = 'forceUS'
 comboModeModifierTrigger = 'rightCommand'
-comboModeTriggerType = 'modifier'
+launcherInputSourceIdentifier = 'com.apple.keylayout.ABC'
 resultListNavigationBindings = 'macOSStandard'
 shelfAutoCloseWhenTasksComplete = true
 showResultsImmediatelyOnActivation = true
@@ -260,6 +288,12 @@ template = 'https://scholar.google.com/scholar?q={{input}}'
 
 [[smartLinks.entries]]
 enabled = true
+name = 'mn'
+requiresInput = true
+template = 'https://zh.moegirl.org.cn/index.php?search={{input}}'
+
+[[smartLinks.entries]]
+enabled = true
 name = 'st'
 requiresInput = true
 template = 'https://stackoverflow.com/search?q={{input}}'
@@ -269,12 +303,6 @@ enabled = true
 name = 'wiki'
 requiresInput = true
 template = 'https://en.wikipedia.org/wiki/Special:Search?search={{input}}'
-
-[[smartLinks.entries]]
-enabled = true
-name = 'yd'
-requiresInput = false
-template = 'tuna://run/path.%252FApplications%252F%25E7%25BD%2591%25E6%2598%2593%25E6%259C%2589%25E9%2581%2593%25E7%25BF%25BB%25E8%25AF%2591.app/Open?show=false'
 
 [[smartLinks.entries]]
 enabled = true

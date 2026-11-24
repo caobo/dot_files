@@ -25,7 +25,7 @@ M.opts = {
 		c = { "clang_format" },
 		cpp = { "clang_format" },
 	},
-	-- 保存时自动格式化（不想要就删掉这段）
+
 	format_on_save = {
 		timeout_ms = 1000,
 		lsp_format = "fallback", -- 没有 formatter 时回退到 LSP 格式化

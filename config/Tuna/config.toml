@@ -323,6 +323,13 @@ catalogIdentifier = 'com.brnbw.tuna.plugins.emoji'
     EmojiSkinTone = 'medium-light'
 
 [[catalogSettings]]
+catalogIdentifier = 'com.brnbw.tuna.themes.alcor'
+
+    [catalogSettings.values]
+    ClearGlass = 'false'
+    ThemeTint = 'system'
+
+[[catalogSettings]]
 catalogIdentifier = 'com.brnbw.tuna.themes.default'
 
     [catalogSettings.values]

@@ -20,7 +20,7 @@ function M.config()
 	-- installed lsp servers
 	local lsp_servers = { "lua_ls", "texlab", "pyright", "bashls", "clangd", "rust_analyzer", "gopls" }
 
-	vim.lsp.config("lua_sl", {
+	vim.lsp.config("lua_ls", {
 		settings = {
 			Lua = {
 				runtime = {
@@ -57,6 +57,9 @@ function M.config()
 	})
 
 	for _, server in ipairs(lsp_servers) do
+		vim.lsp.config(server, {
+			exit_timeout = 2000,
+		})
 		vim.lsp.enable(server)
 	end
 

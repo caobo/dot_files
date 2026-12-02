@@ -232,10 +232,6 @@ id = 'AA886AE9-603A-45D1-9063-06751A9EE9E0'
     subjectIdentifiers = [ 'tuna.clipboard/clipboard.history.root' ]
     type = 'savedCommand'
 
-    [hotkeys.custom.shortcut]
-    carbonKeyCode = 41
-    carbonModifiers = 4096
-
 [settings]
 backspaceBehavior = 'deleteCharacters'
 comboModeCheatsheetBehavior = 'never'

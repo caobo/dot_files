@@ -6,6 +6,7 @@
 
 # Latexmk build properties
 $pdflatex = "pdflatex -file-line-error -halt-on-error -interaction=batchmode -synctex=1 -shell-escape %O %S";
+$xelatex = "xelatex -file-line-error -halt-on-error -interaction=batchmode -synctex=1 -shell-escape %O %S";
 $pdf_mode = 1;
 $postscript_mode = $dvi_mode = 0;
 $bibtex_use = 1;

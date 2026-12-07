@@ -104,7 +104,12 @@ bindkey -r '\C-g'
 # Key bindings
 bindkey -s '\C-k' 'dot_folder_edit\n'
 bindkey -s '\C-e' 'current_folder_edit\n'
+
+if [ -n "$REX_BLOCK" ]; then
+bindkey -s '\C-g' 'rim\n'
+else
 bindkey -s '\C-g' 'tim\n'
+fi
 
 # More color and theme related settings
 ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="underline"
@@ -162,6 +167,8 @@ case "$(uname)" in
         ;;
 esac
 
-if [ -z "$TMUX" ] && [ "$PWD" != "/" ]; then
-    tim "$PWD"
+if [ -z "$REX_BLOCK" ]; then
+    if [ -z "$TMUX" ] && [ "$PWD" != "/" ]; then
+        tim "$PWD"
+    fi
 fi

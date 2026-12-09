@@ -7,6 +7,8 @@ M.dependencies = {
 	-- Automatically install LSPs to stdpath for neovim
 	"mason-org/mason.nvim",
 	"mason-org/mason-lspconfig.nvim",
+	"mason-org/mason-lspconfig.nvim",
+	"WhoIsSethDaniel/mason-tool-installer.nvim",
 	-- Useful status updates for LSP
 	-- NOTE: `opts = {}` is the same as calling `require('fidget').setup({})`
 	{
@@ -56,6 +58,19 @@ function M.config()
 		},
 	})
 
+	vim.lsp.config("bashls", {
+		filetypes = { "bash", "sh", "zsh", "dash" },
+		-- 如果 bashls 内置了 shfmt 支持，也可以通过 settings 传递参数
+		settings = {
+			bashIde = {
+				shfmt = {
+					simplifyCode = true,
+					caseIndent = true,
+				},
+			},
+		},
+	})
+
 	for _, server in ipairs(lsp_servers) do
 		vim.lsp.config(server, {
 			exit_timeout = 2000,
@@ -72,11 +87,21 @@ function M.config()
 		"stylua",
 		"ruff",
 		"tex-fmt",
+		"shfmt",
 	})
 
 	require("mason-lspconfig").setup({
-		ensure_installed = lsp_servers,
+		ensure_installed = {},
 		automatic_installation = true,
+	})
+
+	require("mason-tool-installer").setup({
+		ensure_installed = lsp_servers,
+		-- 开启对 mason-lspconfig 命名约定的支持（例如使用 "lua_ls" 而非其 Mason 包名）
+		integrations = {
+			["mason-lspconfig"] = true,
+		},
+		run_on_start = true, -- 启动时自动检查并安装缺失的工具
 	})
 end
 

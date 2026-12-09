@@ -10,13 +10,13 @@
 # zap plugin manager settings
 # --------------------
 # Created by Zap installer
-ZAP_DIR="${XDG_DATA_HOME:-HOME/.local/share}/zap" 
+ZAP_DIR="${XDG_DATA_HOME:-HOME/.local/share}/zap"
 if [ -f "$ZAP_DIR/zap.zsh" ]; then
     source "$ZAP_DIR/zap.zsh"
 else
     echo "zap is not installed, now will install it."
     mkdir -p "$ZAP_DIR"
-    git clone --depth 1 https://github.com/zap-zsh/zap.git "$ZAP_DIR" &> /dev/null
+    git clone --depth 1 https://github.com/zap-zsh/zap.git "$ZAP_DIR" &>/dev/null
     source "$ZAP_DIR/zap.zsh"
 fi
 
@@ -64,7 +64,7 @@ bindkey '\C-y' autosuggest-accept
 
 # User configuration
 # --------------------
-LESS=-RFX  # Set LESS options for displaying man pages
+LESS=-RFX # Set LESS options for displaying man pages
 export MANPAGER="/usr/bin/less -R --use-color -Ddg -Du+y"
 
 # Enable fzf fuzzy completion
@@ -75,7 +75,7 @@ export MANPAGER="/usr/bin/less -R --use-color -Ddg -Du+y"
 
 # Create and change to a newly created directory
 take() {
-   [ -n "$@" ] && mkdir -p "$@" && cd "$@" || echo "Please name a directory to create."
+    [ -n "$@" ] && mkdir -p "$@" && cd "$@" || echo "Please name a directory to create."
 }
 
 sw() {
@@ -106,9 +106,9 @@ bindkey -s '\C-k' 'dot_folder_edit\n'
 bindkey -s '\C-e' 'current_folder_edit\n'
 
 if [ -n "$REX_BLOCK" ]; then
-bindkey -s '\C-g' 'rim\n'
+    bindkey -s '\C-g' 'rim\n'
 else
-bindkey -s '\C-g' 'tim\n'
+    bindkey -s '\C-g' 'tim\n'
 fi
 
 # More color and theme related settings
@@ -146,25 +146,25 @@ export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \
 greet_message=$(<$HOME/.config/zsh/greeting.txt)
 printf "%s\n" "$greet_message"
 case "$(uname)" in
-    Darwin)
-        if [ ! "$(readlink -f "/var/select/sh")" = "/bin/dash" ]; then
-            printf "Please change your system shell\n"
-            printf "Run the command:\n"
-            printf "sudo ln -sf /bin/dash /private/var/select/sh\n"
-        fi
-        ;;
-    Linux)
-        # ask kitty to use wayland
-        KITTY_ENABLE_WAYLAND=1
-        if not [ ! "$(readlink -f "/bin/sh")" = "/usr/bin/dash" ]; then
-            printf "Please change your system shell\n"
-            printf "Run the command:\n"
-            printf "sudo ln -sf /usr/bin/dash /bin/sh\n"
-        fi
-        ;;
-    *)
-        printf "Unsupported operating system: $(uname)\n"
-        ;;
+Darwin)
+    if [ ! "$(readlink -f "/var/select/sh")" = "/bin/dash" ]; then
+        printf "Please change your system shell\n"
+        printf "Run the command:\n"
+        printf "sudo ln -sf /bin/dash /private/var/select/sh\n"
+    fi
+    ;;
+Linux)
+    # ask kitty to use wayland
+    KITTY_ENABLE_WAYLAND=1
+    if not [ ! "$(readlink -f "/bin/sh")" = "/usr/bin/dash" ]; then
+        printf "Please change your system shell\n"
+        printf "Run the command:\n"
+        printf "sudo ln -sf /usr/bin/dash /bin/sh\n"
+    fi
+    ;;
+*)
+    printf "Unsupported operating system: $(uname)\n"
+    ;;
 esac
 
 if [ -z "$REX_BLOCK" ]; then
@@ -172,3 +172,5 @@ if [ -z "$REX_BLOCK" ]; then
         tim "$PWD"
     fi
 fi
+
+export PATH="/Users/bo/.local/bin:$PATH" # Added by Deck.app

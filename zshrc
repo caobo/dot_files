@@ -174,3 +174,4 @@ if [ -z "$REX_BLOCK" ]; then
 fi
 
 export PATH="/Users/bo/.local/bin:$PATH" # Added by Deck.app
+export PATH="/Users/bo/.local/bin:$PATH"  # Added by Deck.app

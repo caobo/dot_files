@@ -12,7 +12,7 @@
   "appearance": {
     "theme": "dark",
     "animations": true,
-    "iconStyle": "colorful",
+    "iconStyle": "system",
     "interfaceSize": "larger",
     "compactMode": false,
     "compactBarCommands": [
@@ -77,7 +77,7 @@
     "enabled": false
   },
   "ai": {
-    "enabled": true,
+    "enabled": false,
     "webSearch": false,
     "choices": true,
     "expandsReasoning": false,
@@ -211,7 +211,7 @@
     "commands": {}
   },
   "clipboard": {
-    "enabled": false,
+    "enabled": true,
     "retentionDays": 90,
     "defaultAction": "paste",
     "disabledApps": [
@@ -220,7 +220,7 @@
     ],
     "commands": {
       "clipboard-history": {
-        "shortcut": "ctrl+option+shift+cmd+v",
+        "shortcut": "ctrl+;",
         "alias": null,
         "showInLauncher": true
       }

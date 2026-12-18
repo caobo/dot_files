@@ -1,0 +1,339 @@
+# Glide 完整配置，由 yabairc + skhdrc 迁移。
+# 安装位置：~/.config/glide/glide.toml
+# 修改后运行：glide config update
+# 窗口规则按顺序匹配，首个匹配项生效；具体例外必须放在通用规则之前。
+
+[settings]
+# 基础行为
+animate = false
+default_disable = false
+auto_restore = true
+default_layout_kind = "tree"
+default_keys = false
+
+# 鼠标行为：鼠标移动不改变焦点，键盘切换焦点时鼠标跟随。
+focus_follows_mouse = false
+mouse_follows_focus = true
+mouse_hides_on_focus = false
+
+# 窗口间距，单位为像素。
+outer_gap = 1
+inner_gap = 1
+
+# 菜单栏与分组条。
+status_icon.enable = true
+group_bars.enable = true
+group_bars.thickness = 6
+group_bars.gap = 0
+
+[settings.experimental]
+status_icon.space_index = true
+
+[keys]
+# ── 焦点移动 ──────────────────────────────────────────────
+"Alt + H" = { move_focus = "left" }
+"Alt + J" = { move_focus = "down" }
+"Alt + K" = { move_focus = "up" }
+"Alt + L" = { move_focus = "right" }
+
+# ── 分割与分组 ────────────────────────────────────────────
+# 横向分割：后续窗口左右排列。
+"Alt + Backslash" = { split = "horizontal" }
+# 纵向分割：后续窗口上下排列；也可据此创建 Stacked Group。
+"Alt + Equal" = { split = "vertical" }
+# 将当前窗口的父容器转换为 Stacked Group。
+"Alt + S" = { group = "vertical" }
+# 取消当前分组。
+"Alt + U" = "ungroup"
+
+# ── 移动当前窗口 ──────────────────────────────────────────
+"Alt + Cmd + H" = { move_node = "left" }
+"Alt + Cmd + J" = { move_node = "down" }
+"Alt + Cmd + K" = { move_node = "up" }
+"Alt + Cmd + L" = { move_node = "right" }
+
+# ── 调整窗口大小 ──────────────────────────────────────────
+# 不指定 direction：自动沿当前父容器的排列方向缩放。
+# 优先向后面的相邻窗口借出/让出空间；若已是最后一个，则向前一个窗口调整。
+# H / J 都缩小，L / K 都增大，可按习惯任选一对。
+"Ctrl + Shift + H" = { resize = { percent = -5 } }
+"Ctrl + Shift + J" = { resize = { percent = -5 } }
+"Ctrl + Shift + K" = { resize = { percent = 5 } }
+"Ctrl + Shift + L" = { resize = { percent = 5 } }
+
+# ── 布局操作 ──────────────────────────────────────────────
+# 切换父容器方向；在分组中则切换 Tabbed / Stacked。
+"Alt + R" = "toggle_orientation"
+"Alt + E" = "toggle_orientation"
+# 均衡当前 Space 中所有容器的尺寸。
+"Alt + B" = "balance"
+# 当前窗口在平铺与浮动之间切换。
+"Alt + T" = "toggle_window_floating"
+# 切换当前窗口的 Glide 全屏布局。
+"Ctrl + Alt + Cmd + M" = "toggle_fullscreen"
+
+# ── Glide 全局控制 ────────────────────────────────────────
+"Alt + Z" = "toggle_space_activated"
+"Alt + Shift + E" = "save_and_exit"
+
+# 以下 yabai 操作没有对应的 Glide 命令，因此不生成无效绑定：
+# - Alt + Y / Alt + X：BSP 镜像。
+# - Ctrl + Alt + Cmd + H / L：跨显示器移动窗口并跟随。
+# - Ctrl + Alt + C：使用 yabai grid 将浮动窗口居中。
+# Ctrl + Alt + H / L / 1...7 已通过上面的 mimi 命令恢复。
+
+# ══════════════════════════════════════════════════════════
+# 窗口规则
+# ══════════════════════════════════════════════════════════
+
+# 微信主窗口保持平铺；其他微信窗口由后面的通用规则设为浮动。
+[[window_rules]]
+if.app_name = "WeChat"
+if.title_regex = '^WeChat \(Chats\)$'
+float = false
+
+# ── 应用与标题组合规则 ────────────────────────────────────
+[[window_rules]]
+if.app_name = "Finder"
+if.title_regex = '(Co(py|nnect)|Move|Info|Pref)'
+float = true
+
+[[window_rules]]
+if.app_name = "Safari"
+if.title_regex = '^(General|(Tab|Password|Website|Extension)s|AutoFill|Se(arch|curity)|Privacy|Advance)$'
+float = true
+
+[[window_rules]]
+if.app_name = "Zotero"
+if.title_regex = '^(Plugins Manager|Add-on Market|Metadata Retrieval)$'
+float = true
+
+[[window_rules]]
+if.app_name = "System Information"
+if.title_regex = 'About This Mac'
+float = true
+
+[[window_rules]]
+if.app_name = "Mathematica"
+if.title_regex = 'Welcome to Wolfram Mathematica.*'
+float = true
+
+# 保留原 yabai 配置中的 Calender 拼写。
+[[window_rules]]
+if.app_name = "Calender"
+if.title_regex = ' '
+float = true
+
+# app_name 是不区分大小写的子串匹配，不支持正则表达式。
+# 因此这些 Arc 规则可能比原来的 ^Arc.* 匹配范围稍宽。
+[[window_rules]]
+if.app_name = "Arc"
+if.title_regex = '(Bo|General|Profiles|Shortcuts|Links|Advance)'
+float = true
+
+[[window_rules]]
+if.app_name = "Arc"
+if.title_regex = 'Little Arc.*'
+float = true
+
+# 微信通用浮动规则，必须位于主窗口例外之后。
+[[window_rules]]
+if.app_name = "WeChat"
+float = true
+
+# ── 自动浮动应用 ──────────────────────────────────────────
+# 原来的 ^App.*$ 已迁移为 app_name 子串匹配，范围可能稍宽。
+[[window_rules]]
+if.app_name = "Activity Monitor"
+float = true
+
+[[window_rules]]
+if.app_name = "AdGuard"
+float = true
+
+[[window_rules]]
+if.app_name = "Alfred"
+float = true
+
+[[window_rules]]
+if.app_name = "App Store"
+float = true
+
+[[window_rules]]
+if.app_name = "AppCleaner"
+float = true
+
+[[window_rules]]
+if.app_name = "Archive Utility"
+float = true
+
+[[window_rules]]
+if.app_name = "Calculator"
+float = true
+
+[[window_rules]]
+if.app_name = "Cardinal"
+float = true
+
+[[window_rules]]
+if.app_name = "Dictionary"
+float = true
+
+[[window_rules]]
+if.app_name = "FaceTime"
+float = true
+
+[[window_rules]]
+if.app_name = "Hand Mirror"
+float = true
+
+[[window_rules]]
+if.app_name = "Ice"
+float = true
+
+[[window_rules]]
+if.app_name = "Input Source Pro"
+float = true
+
+[[window_rules]]
+if.app_name = "Keka"
+float = true
+
+[[window_rules]]
+if.app_name = "Keychain"
+float = true
+
+[[window_rules]]
+if.app_name = "Loon"
+float = true
+
+[[window_rules]]
+if.app_name = "Messages"
+float = true
+
+[[window_rules]]
+if.app_name = "Mole"
+float = true
+
+[[window_rules]]
+if.app_name = "Music"
+float = true
+
+[[window_rules]]
+if.app_name = "NetEaseMusic"
+float = true
+
+[[window_rules]]
+if.app_name = "Notifications"
+float = true
+
+[[window_rules]]
+if.app_name = "Numi"
+float = true
+
+[[window_rules]]
+if.app_name = "Preview"
+float = true
+
+[[window_rules]]
+if.app_name = "Python"
+float = true
+
+[[window_rules]]
+if.app_name = "Quantumult X"
+float = true
+
+[[window_rules]]
+if.app_name = "Raycast"
+float = true
+
+[[window_rules]]
+if.app_name = "Screen Sharing"
+float = true
+
+[[window_rules]]
+if.app_name = "Screens"
+float = true
+
+[[window_rules]]
+if.app_name = "Shortcuts"
+float = true
+
+[[window_rules]]
+if.app_name = "Sip"
+float = true
+
+[[window_rules]]
+if.app_name = "Software Update"
+float = true
+
+[[window_rules]]
+if.app_name = "System"
+float = true
+
+[[window_rules]]
+if.app_name = "System Information"
+float = true
+
+[[window_rules]]
+if.app_name = "System Settings"
+float = true
+
+[[window_rules]]
+if.app_name = "Tuna"
+float = true
+
+[[window_rules]]
+if.app_name = "VooV"
+float = true
+
+[[window_rules]]
+if.app_name = "WeCom"
+float = true
+
+[[window_rules]]
+if.app_name = "Windows App"
+float = true
+
+[[window_rules]]
+if.app_name = "iStat Menus"
+float = true
+
+[[window_rules]]
+if.app_name = "mpv"
+float = true
+
+[[window_rules]]
+if.app_name = "wezterm-gui"
+float = true
+
+[[window_rules]]
+if.app_name = "zoom.us"
+float = true
+
+# 原来的 app=.*Booth$ 规则；app_name 不支持末尾锚定。
+[[window_rules]]
+if.app_name = "Booth"
+float = true
+
+# ── 全局标题规则 ──────────────────────────────────────────
+# 放在最后，确保前面的应用特定规则优先匹配。
+[[window_rules]]
+if.title_regex = 'Preference.*'
+float = true
+
+[[window_rules]]
+if.title_regex = 'Setting.*'
+float = true
+
+[[window_rules]]
+if.title_regex = 'General.*'
+float = true
+
+[[window_rules]]
+if.title_regex = 'AI Chat'
+float = true
+
+[[window_rules]]
+if.title_regex = 'Software Update'
+float = true
